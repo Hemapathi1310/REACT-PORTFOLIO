@@ -27,11 +27,12 @@ function Projects() {
     <div className="container">
       <nav className="navbar" style={style}>
         <div className="logo">💻 <span>Hema.dev</span>
-        </div> <div className="nav-item">
-          <Link to="/" className="nav-link">Home</Link>
-          <Link to="/projects" className="nav-link">Projects</Link>
-          <Link to="/contact" className="nav-link">Contact</Link>
-        </div>
+          <div className={`nav-item ${isOpen ? "open" : ""}`}>
+            <Link to="/" className="nav-link" onClick={() => setIsOpen(false)}>Home</Link>
+            <Link to="/projects" className="nav-link" onClick={() => setIsOpen(false)}>Projects</Link>
+            <Link to="/contact" className="nav-link" onClick={() => setIsOpen(false)}>Contact</Link>
+          </div>
+          </div>
       </nav>
       <div className="menu">
         {categories.map((cat) => (<button key={cat} className={active === cat ? "active" : ""} onClick={() => setActive(cat)} > {cat} </button>))} </div>
