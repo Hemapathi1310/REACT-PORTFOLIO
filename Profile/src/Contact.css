@@ -106,21 +106,16 @@ footer {
   text-align: right;
  
 }
-.right p{
-    font-size: 13px;
-    margin-top: 20px;
-    margin-left: 20px;
-}
-.footer-content .icons a img {
-  width: 20px;
-  filter: invert(1);
-  opacity: 0.8;
-  transition: 0.3s;
-  margin-bottom: 20px;
-}
+
+
 
 .footer-content .icons a img:hover {
   opacity: 1;
+}
+.figma{
+  font-size: 13px;
+  margin-top: 30px;
+  margin-left: -20px;
 }
 
 /* --------------------------
@@ -153,65 +148,43 @@ footer {
         font-size: 16px;
     }
 }
-
-/* --------------------------
-   768px — Hamburger menu zone
---------------------------- */
 @media (max-width: 768px) {
     .contact-container {
         padding: 1rem;
         text-align: center;
     }
-
     .contact-box {
         width: 80%;
         padding: 1.5rem;
     }
-
     .contact-title {
         font-size: 26px;
     }
-
     .form-input {
         width: 100%;
         font-size: 15px;
     }
-
     .submit-btn {
         width: 100%;
         padding: 0.8rem;
     }
 }
-
-/* --------------------------
-   576px
---------------------------- */
 @media (max-width: 576px) {
     .contact-box {
         width: 90%;
         padding: 1.2rem;
     }
-
     .contact-title {
         font-size: 22px;
     }
-
     .form-input {
         font-size: 14px;
     }
-}
-
-/* --------------------------
-   500px
---------------------------- */
-@media (max-width: 500px) {
-    .contact-container {
-        padding: 0.8rem;
+    .resp-left{
+      visibility: hidden;
+      display: none;
     }
-    .contact-title {
-        font-size: 20px;
-    }
-    .submit-btn {
-        padding: 0.7rem;
+    .resp-figma{
+      margin-left: 140px;
     }
 }
