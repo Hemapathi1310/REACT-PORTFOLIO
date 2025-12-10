@@ -120,12 +120,95 @@ footer {
   opacity: 1;
 }
 
-@media (max-width: 768px) {
-    h1 {
-        font-size: 2rem;
+/* --------------------------
+   1400px
+--------------------------- */
+@media (max-width: 1400px) {
+    .contact-container {
+        padding: 2rem 4rem;
+    }
+}
+
+/* --------------------------
+   1200px
+--------------------------- */
+@media (max-width: 1200px) {
+    .contact-box {
+        width: 60%;
+    }
+}
+
+/* --------------------------
+   992px
+--------------------------- */
+@media (max-width: 992px) {
+    .contact-box {
+        width: 70%;
     }
 
-    .subtitle {
-        font-size: 0.9rem;
+    .form-input {
+        font-size: 16px;
+    }
+}
+
+/* --------------------------
+   768px — Hamburger menu zone
+--------------------------- */
+@media (max-width: 768px) {
+    .contact-container {
+        padding: 1rem;
+        text-align: center;
+    }
+
+    .contact-box {
+        width: 80%;
+        padding: 1.5rem;
+    }
+
+    .contact-title {
+        font-size: 26px;
+    }
+
+    .form-input {
+        width: 100%;
+        font-size: 15px;
+    }
+
+    .submit-btn {
+        width: 100%;
+        padding: 0.8rem;
+    }
+}
+
+/* --------------------------
+   576px
+--------------------------- */
+@media (max-width: 576px) {
+    .contact-box {
+        width: 90%;
+        padding: 1.2rem;
+    }
+
+    .contact-title {
+        font-size: 22px;
+    }
+
+    .form-input {
+        font-size: 14px;
+    }
+}
+
+/* --------------------------
+   500px
+--------------------------- */
+@media (max-width: 500px) {
+    .contact-container {
+        padding: 0.8rem;
+    }
+    .contact-title {
+        font-size: 20px;
+    }
+    .submit-btn {
+        padding: 0.7rem;
     }
 }
