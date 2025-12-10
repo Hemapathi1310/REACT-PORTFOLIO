@@ -19,20 +19,32 @@ const items = [
   { id: 7, category: "PYTHON", title: "Shopping-Card", img: shop, description: "A shopping cart system implemented using Python for managing products and orders.", link: "https://693307cc680ce1007aafb2fb--unrivaled-taiyaki-017bf8.netlify.app/", github: "https://github.com/Hemapathi1310?tab=repositories" },
   { id: 8, category: "PYTHON", title: "Cocession-stand", img: concession, description: "A concession stand management system developed in Python for tracking sales and inventory.", link: "https://6933d9843ed019d4f4b599d7--stellar-churros-5c8551.netlify.app/", github: "https://github.com/Hemapathi1310?tab=repositories" }];
 const categories = ["ALL", "HTML&CSS", "JAVASCRIPT", "PYTHON"];
+
 function Projects() {
+
+  const [isOpen, setIsOpen] = useState(false);
+
   const [active, setActive] = useState("ALL");
   const filteredItems = active === "ALL" ? items : items.filter((item) => item.category === active);
   const style = { width: '100%', marginbottom: '80px', }
   return (
     <div className="container">
-      <nav className="navbar" style={style}>
-        <div className="logo">💻 <span>Hema.dev</span>
-          <div className={`nav-item ${isOpen ? "open" : ""}`}>
-            <Link to="/" className="nav-link" onClick={() => setIsOpen(false)}>Home</Link>
-            <Link to="/projects" className="nav-link" onClick={() => setIsOpen(false)}>Projects</Link>
-            <Link to="/contact" className="nav-link" onClick={() => setIsOpen(false)}>Contact</Link>
-          </div>
-          </div>
+      <nav className="navbar">
+        <div className="logo">💻 <span>Hema.dev</span></div>
+        <div
+          className={`hamburger ${isOpen ? "active" : ""}`}
+          onClick={() => setIsOpen(!isOpen)}
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <div className={`nav-item ${isOpen ? "open" : ""}`}>
+          <Link to="/" className="nav-link" onClick={() => setIsOpen(false)}>Home</Link>
+          <Link to="/projects" className="nav-link" onClick={() => setIsOpen(false)}>Projects</Link>
+          <Link to="/contact" className="nav-link" onClick={() => setIsOpen(false)}>Contact</Link>
+        </div>
       </nav>
       <div className="menu">
         {categories.map((cat) => (<button key={cat} className={active === cat ? "active" : ""} onClick={() => setActive(cat)} > {cat} </button>))} </div>
