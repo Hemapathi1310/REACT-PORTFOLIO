@@ -6,6 +6,9 @@ import Projects from './Projects';
 import Home from './Home';
 
 function Contact() {
+  
+    const [isOpen, setIsOpen] = useState(false);
+
   const [fname, setFname] = useState('');
   const [lname, setLname] = useState('');
   const [email, setEmail] = useState('');
@@ -24,14 +27,23 @@ function Contact() {
 
   return (
     <div className='contact-container'>
-      <nav className="navbar" >
-        <div className="logo">💻 <span>Hema.dev</span></div>
-        <div className="nav-item">
-          <Link to="/" className="nav-link">Home</Link>
-          <Link to="/projects" className="nav-link">Projects</Link>
-          <Link to="/contact" className="nav-link">Contact</Link>
-        </div>
-      </nav>
+      <nav className="navbar">
+                          <div className="logo">💻 <span>Hema.dev</span></div>
+                          <div
+                              className={`hamburger ${isOpen ? "active" : ""}`}
+                              onClick={() => setIsOpen(!isOpen)}
+                          >
+                              <span></span>
+                              <span></span>
+                              <span></span>
+                          </div>
+      
+                          <div className={`nav-item ${isOpen ? "open" : ""}`}>
+                              <Link to="/" className="nav-link" onClick={() => setIsOpen(false)}>Home</Link>
+                              <Link to="/projects" className="nav-link" onClick={() => setIsOpen(false)}>Projects</Link>
+                              <Link to="/contact" className="nav-link" onClick={() => setIsOpen(false)}>Contact</Link>
+                          </div>
+                      </nav>
       <section className="contact-sections">
         <div className="content" >
           <div className="text-box">
