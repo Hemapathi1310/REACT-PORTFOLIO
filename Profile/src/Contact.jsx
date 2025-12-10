@@ -19,11 +19,25 @@ function Contact() {
     alert(`Name, ${fname}` + ` ${lname} \nEmail: ${email} \nContact: ${contact}`);
   };
   const style = {
-    fontSize: '10px'
+    fontSize: '10px',
+    marginLeft: '140px',
+    marginTop: '10px'  
   };
   const styleLine = {
-    fontSize: '13px'
+    fontSize: '13px',
+    marginTop: '10px',
+    marginLeft: '140px',
+    
   }
+  
+  const styleicon={
+    width: '20px',
+  filter: 'invert(1)',
+  opacity: '0.8',
+  transition: '0.3s',
+  marginBottom: '20px'
+  }
+
 
   return (
     <div className='contact-container'>
@@ -63,18 +77,18 @@ function Contact() {
         </div>
       </section>
       <footer>
-        <div class="footer-content">
-          <div class="left">
+        <div className="footer-content">
+          <div className="left resp-left">
             <p><strong>Hema Sankar</strong></p>
             <p style={styleLine}>📍 Based in India</p>
             <p style={style}>© 2025 Hema. All rights reserved.</p>
           </div>
-          <div class="right">
-            <p>Website Designed in Figma. Built with HTML & CSS.</p>
+          <div className="right">
+            <p className='figma resp-figma'>Website Designed in Figma. Built with HTML & CSS.</p>
             <div className="social-icons">
               <a href="https://github.com/Hemapathi1310?tab=repositories">
                 <img
-                  src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/github.svg" alt="GitHub" /></a>
+                  src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/github.svg" alt="GitHub" style={styleicon}/></a>
               <a
                 href="https://www.linkedin.com/in/hema-s-14259a288?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><img
                   src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/linkedin.svg" alt="LinkedIn" /></a>
