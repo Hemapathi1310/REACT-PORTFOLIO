@@ -5,7 +5,7 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  height: 590px;
+  height: 569px;
 }
 .navbar{
    background: radial-gradient(circle at bottom right, #1a1a2e, #000);
@@ -109,6 +109,7 @@ footer {
 .right p{
     font-size: 13px;
     margin-top: 20px;
+    margin-left: 20px;
 }
 .footer-content .icons a img {
   width: 20px;
